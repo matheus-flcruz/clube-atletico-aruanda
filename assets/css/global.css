@@ -1,0 +1,28 @@
+@import url();
+
+:root {
+    --cor-preto-jenipapo: #0B0C10;
+    --cor-vermelho-urucum: #C21820;
+    --cor-branco-raiz: #F8F9FA;
+    --cor-marrom-terra: #5C3A21;
+    --cor-ouro-aruanda: #D4AF37;
+
+    --cor-vermelho-fera: #E5252E;
+    --cor-ouro-foco: #F5C542;
+    --corverde-kayapo: #27824A;
+    --cor-laranja-fogo: #E37A17;
+    --cor-azul-celeste: #1D70B8;
+
+    --cor-cinza-lança: #1F2229;
+    --cor-cinza-textura: #3A3F47;
+    --cor-cinza-nevoa: #8E95A3;
+    --cor-cinza-cinza: #E2E8F0;
+
+    --bg-gradient: linear-gradient(45deg, var(--cor-vermelho-urucum), var(--cor-preto-jenipapo), var(--cor-branco-raiz));
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
