@@ -26,3 +26,50 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body {
+    font-family: '', sans-serif;
+    line-height: 1.6;
+    background-color: var(--cor-preto-jenipapo);
+    color: var(--cor-branco-raiz);
+    padding-top: 130px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--cor-preto-jenipapo);
+}
+
+/* HEADER */
+
+.main-header {
+    position: fixed;
+    background-color: var(--cor-preto-jenipapo);
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.header-top {
+    height: 90px;
+    background-color: var(--cor-vermelho-urucum);
+}
+
+.social-icons {
+    display: flex;
+    justify-content: end;
+    margin-right: 25px;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+    margin: 30px 10px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
