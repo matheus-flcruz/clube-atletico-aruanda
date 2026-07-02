@@ -1,0 +1,75 @@
+@import url();
+
+:root {
+    --cor-preto-jenipapo: #0B0C10;
+    --cor-vermelho-urucum: #C21820;
+    --cor-branco-raiz: #F8F9FA;
+    --cor-marrom-terra: #5C3A21;
+    --cor-ouro-aruanda: #D4AF37;
+
+    --cor-vermelho-fera: #E5252E;
+    --cor-ouro-foco: #F5C542;
+    --corverde-kayapo: #27824A;
+    --cor-laranja-fogo: #E37A17;
+    --cor-azul-celeste: #1D70B8;
+
+    --cor-cinza-lança: #1F2229;
+    --cor-cinza-textura: #3A3F47;
+    --cor-cinza-nevoa: #8E95A3;
+    --cor-cinza-cinza: #E2E8F0;
+
+    --bg-gradient: linear-gradient(45deg, var(--cor-vermelho-urucum), var(--cor-preto-jenipapo), var(--cor-branco-raiz));
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: '', sans-serif;
+    line-height: 1.6;
+    background-color: var(--cor-preto-jenipapo);
+    color: var(--cor-branco-raiz);
+    padding-top: 130px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--cor-preto-jenipapo);
+}
+
+/* HEADER */
+
+.main-header {
+    position: fixed;
+    background-color: var(--cor-preto-jenipapo);
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.header-top {
+    height: 90px;
+    background-color: var(--cor-vermelho-urucum);
+}
+
+.social-icons {
+    display: flex;
+    justify-content: end;
+    margin-right: 25px;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+    margin: 30px 10px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
